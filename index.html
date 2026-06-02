@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Food Ordering System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Online Food Ordering System</h1>
+<nav>
+<a href="#menu">Menu</a>
+<a href="#cart">Cart</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>Order Your Favorite Food</h2>
+<p>Simple responsive demo website.</p>
+</section>
+
+<section id="menu">
+<h2>Menu</h2>
+<div class="grid">
+<div class="card"><h3>Burger</h3><p>$8</p><button onclick="addItem('Burger',8)">Add to Cart</button></div>
+<div class="card"><h3>Pizza</h3><p>$12</p><button onclick="addItem('Pizza',12)">Add to Cart</button></div>
+<div class="card"><h3>Fries</h3><p>$4</p><button onclick="addItem('Fries',4)">Add to Cart</button></div>
+</div>
+</section>
+
+<section id="cart">
+<h2>Cart</h2>
+<ul id="cartItems"></ul>
+<p><strong>Total: $<span id="total">0</span></strong></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
